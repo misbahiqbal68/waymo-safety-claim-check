@@ -1,0 +1,242 @@
+{
+  "rows": {
+    "comparisons": 1804,
+    "geographic": 19032
+  },
+  "waymo_million_miles": 271.329,
+  "claims": {
+    "injury": {
+      "claim": "82% fewer injury crashes than human drivers",
+      "group": "All Crashes",
+      "versions": [
+        {
+          "benchmark": "Any-injury-reported",
+          "unreported_added": true,
+          "matched_to_streets": true,
+          "waymo_count": 183,
+          "waymo_ipmm": 0.6744576921581616,
+          "benchmark_ipmm": 3.7736492013736367,
+          "reduction_pct": 82.12717568149542,
+          "range_low_pct": 78.92471833307198,
+          "range_high_pct": 84.96016786327638
+        },
+        {
+          "benchmark": "Any-injury-reported (non-Dynamic)",
+          "unreported_added": true,
+          "matched_to_streets": false,
+          "waymo_count": 183,
+          "waymo_ipmm": 0.6744576921581616,
+          "benchmark_ipmm": 3.136081908112154,
+          "reduction_pct": 78.49362000356142,
+          "range_low_pct": 74.63879966327538,
+          "range_high_pct": 81.90341136677831
+        },
+        {
+          "benchmark": "Any-injury-reported (Observed, Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": true,
+          "waymo_count": 183,
+          "waymo_ipmm": 0.6744576921581619,
+          "benchmark_ipmm": 2.5806858558818475,
+          "reduction_pct": 73.86517655293257,
+          "range_low_pct": 69.17873618055317,
+          "range_high_pct": 78.01011346818366
+        },
+        {
+          "benchmark": "Any-injury-reported (observed, non-Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": false,
+          "waymo_count": 183,
+          "waymo_ipmm": 0.6744576921581616,
+          "benchmark_ipmm": 2.144397432991544,
+          "reduction_pct": 68.5479155224851,
+          "range_low_pct": 62.90521137176566,
+          "range_high_pct": 73.53797866504938
+        }
+      ],
+      "rebuilt_headline_pct": 82.12716895775414,
+      "underreporting_ratio": {
+        "matched": 1.4622660068341178,
+        "not_matched": 1.462453675733588
+      },
+      "verdict": "Depends on the method"
+    },
+    "pedestrian": {
+      "claim": "93% fewer pedestrian injury crashes",
+      "group": "Pedestrian",
+      "versions": [
+        {
+          "benchmark": "Any-injury-reported",
+          "unreported_added": true,
+          "matched_to_streets": true,
+          "waymo_count": 7,
+          "waymo_ipmm": 0.025798928115339525,
+          "benchmark_ipmm": 0.34415317251642147,
+          "reduction_pct": 92.50364948644821,
+          "range_low_pct": 83.25479806071814,
+          "range_high_pct": 97.3918466344632
+        },
+        {
+          "benchmark": "Any-injury-reported (non-Dynamic)",
+          "unreported_added": true,
+          "matched_to_streets": false,
+          "waymo_count": 7,
+          "waymo_ipmm": 0.025798928115339518,
+          "benchmark_ipmm": 0.27828726891196276,
+          "reduction_pct": 90.72938973593466,
+          "range_low_pct": 79.28791234339238,
+          "range_high_pct": 96.77490004348057
+        },
+        {
+          "benchmark": "Any-injury-reported (Observed, Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": true,
+          "waymo_count": 7,
+          "waymo_ipmm": 0.025798928115339518,
+          "benchmark_ipmm": 0.23794122046599547,
+          "reduction_pct": 89.157436418619,
+          "range_low_pct": 75.7721980398947,
+          "range_high_pct": 96.22841436894352
+        },
+        {
+          "benchmark": "Any-injury-reported (observed, non-Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": false,
+          "waymo_count": 7,
+          "waymo_ipmm": 0.025798928115339525,
+          "benchmark_ipmm": 0.19240032246660857,
+          "reduction_pct": 86.59101617679619,
+          "range_low_pct": 70.03002076210495,
+          "range_high_pct": 95.33643644089788
+        }
+      ],
+      "rebuilt_headline_pct": 92.50364666632754,
+      "underreporting_ratio": {
+        "matched": 1.4463789495675252,
+        "not_matched": 1.446397102376271
+      },
+      "verdict": "Solid"
+    },
+    "rear_end": {
+      "claim": "Driverless taxis cut rear-end injury crashes in half",
+      "group": "V2V F2R",
+      "versions": [
+        {
+          "benchmark": "Any-injury-reported",
+          "unreported_added": true,
+          "matched_to_streets": true,
+          "waymo_count": 88,
+          "waymo_ipmm": 0.3243293820214111,
+          "benchmark_ipmm": 0.625590178078919,
+          "reduction_pct": 48.156254144307155,
+          "range_low_pct": 34.256184927341515,
+          "range_high_pct": 59.78507294924346
+        },
+        {
+          "benchmark": "Any-injury-reported (non-Dynamic)",
+          "unreported_added": true,
+          "matched_to_streets": false,
+          "waymo_count": 88,
+          "waymo_ipmm": 0.3243293820214111,
+          "benchmark_ipmm": 0.5261619608035407,
+          "reduction_pct": 38.359401442456274,
+          "range_low_pct": 21.816562925395434,
+          "range_high_pct": 52.194365258945965
+        },
+        {
+          "benchmark": "Any-injury-reported (Observed, Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": true,
+          "waymo_count": 88,
+          "waymo_ipmm": 0.32432938202141115,
+          "benchmark_ipmm": 0.4262824709684584,
+          "reduction_pct": 23.916791303996877,
+          "range_low_pct": 3.46864786324248,
+          "range_high_pct": 41.00907605623944
+        },
+        {
+          "benchmark": "Any-injury-reported (observed, non-Dynamic)",
+          "unreported_added": false,
+          "matched_to_streets": false,
+          "waymo_count": 88,
+          "waymo_ipmm": 0.3243293820214111,
+          "benchmark_ipmm": 0.35852054816875345,
+          "reduction_pct": 9.536738220998364,
+          "range_low_pct": -14.810807043092943,
+          "range_high_pct": 29.878145449535165
+        }
+      ],
+      "rebuilt_headline_pct": 48.15623464073414,
+      "underreporting_ratio": {
+        "matched": 1.4675484465914337,
+        "not_matched": 1.4675922021514913
+      },
+      "verdict": "Don't say it yet"
+    }
+  },
+  "fatal": {
+    "versions": [
+      {
+        "benchmark": "Any Fatal (Dynamic)",
+        "matched_to_streets": true,
+        "waymo_count": 2,
+        "reduction_pct": 79.25985043363302,
+        "range_low_pct": 15.347614114338437,
+        "range_high_pct": 98.27111641415082
+      },
+      {
+        "benchmark": "Any Fatal",
+        "matched_to_streets": false,
+        "waymo_count": 2,
+        "reduction_pct": 73.05207011553239,
+        "range_low_pct": -10.155312665821059,
+        "range_high_pct": 97.75519701803854
+      }
+    ],
+    "verdict": "Don't say it yet"
+  },
+  "street_matching": {
+    "county": "San Francisco",
+    "areas": 134,
+    "rate_all_areas": 2.7662728456280847,
+    "rate_weighted_by_waymo_miles": 3.5602791610938973,
+    "weighted_vs_all_areas": 1.2870310919332084,
+    "top_areas": [
+      {
+        "s2_cell": "9260949581900808192",
+        "waymo_miles": 2902931.447407083,
+        "human_crashes": 166.74747474747474,
+        "human_miles": 56200021.207115754,
+        "rate": 2.967035797601479
+      },
+      {
+        "s2_cell": "9263761651608322048",
+        "waymo_miles": 2563174.545500143,
+        "human_crashes": 138.64309764309763,
+        "human_miles": 16187312.244715469,
+        "rate": 8.564923907510293
+      },
+      {
+        "s2_cell": "9260949616260546560",
+        "waymo_miles": 2489759.188928727,
+        "human_crashes": 190.3299663299663,
+        "human_miles": 45816118.58888834,
+        "rate": 4.154214110492688
+      },
+      {
+        "s2_cell": "9260949547541069824",
+        "waymo_miles": 2234998.50538508,
+        "human_crashes": 97.68686868686868,
+        "human_miles": 31326710.993654452,
+        "rate": 3.1183250838767007
+      },
+      {
+        "s2_cell": "9260949959857930240",
+        "waymo_miles": 2067880.8915994836,
+        "human_crashes": 53.58249158249158,
+        "human_miles": 26302957.7292367,
+        "rate": 2.0371279965573104
+      }
+    ]
+  }
+}

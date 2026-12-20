@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Waymo safety claim memo</title><style>
+@page { size: letter; margin: 0.55in; }
+body { font: 10.5pt/1.38 Georgia, serif; color: #1a1a1a; }
+h1 { font-size: 16pt; margin: 2px 0 4px; } h2 { font-size: 11pt; margin: 12px 0 3px; text-transform: uppercase; letter-spacing: .04em; color: #333; }
+.tag { font: bold 8.5pt Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #8a1c1c; margin: 0; }
+.meta { font: 8.5pt Arial, sans-serif; color: #555; margin: 0 0 6px; }
+.say { font-size: 12pt; border-left: 3px solid #1a1a1a; padding: 4px 10px; margin: 4px 0; background: #f4f4f2; }
+ul { margin: 3px 0; padding-left: 18px; } li { margin: 2px 0; } p { margin: 4px 0; }
+table { border-collapse: collapse; font: 9.5pt Arial, sans-serif; margin: 4px 0; }
+th, td { border: 1px solid #ccc; padding: 3px 9px; text-align: center; } small { color: #555; }
+</style></head><body>
+<p class="tag">For information</p>
+<h1>What you can safely say about Waymo's injury-crash record</h1>
+<p class="meta">To: City council member &middot; From: Transportation department analyst &middot; Claim checked: &ldquo;82% fewer injury crashes than human drivers&rdquo;</p>
+
+<h2>1. Recommended wording</h2>
+<p class="say">&ldquo;DRAFT, REPLACE WITH YOUR OWN: Across 271 million driverless miles, Waymo&#x27;s cars had at least two-thirds fewer injury crashes per mile than human drivers in the same cities, under every method Waymo publishes.&rdquo;</p>
+<p>Behind it: every version of Waymo's comparison shows fewer injury crashes, from 69%
+(range 63% to 74%) to 82% (range 79% to 85%), based on
+183 injury crashes in 271 million driverless miles.</p>
+
+<h2>2. Don't say</h2>
+<ul>
+<li><b>&ldquo;82% fewer injury crashes&rdquo;</b> as a plain fact. It holds only with both of Waymo's adjustments; without them it's 69%.</li>
+<li><b>&ldquo;Driverless taxis cut rear-end injury crashes in half.&rdquo;</b> The four versions run from 10% to 48%, and one range includes no difference at all.</li>
+<li><b>&ldquo;Waymo has fewer fatal crashes.&rdquo;</b> It rests on 2 fatal crashes, and without street matching the range (-10% to 98%) includes no difference.</li>
+</ul>
+
+<h2>3. Why the number moves</h2>
+<table>
+<tr><th></th><th>Matched to Waymo's streets</th><th>Not matched</th></tr>
+<tr><th>Unreported crashes added</th><td>82%<br><small>range 79% to 85%</small></td><td>78%<br><small>range 75% to 82%</small></td></tr>
+<tr><th>Police-reported only</th><td>74%<br><small>range 69% to 78%</small></td><td>69%<br><small>range 63% to 74%</small></td></tr>
+</table>
+<ul>
+<li><b>Unreported crashes</b> moves the claim most. Waymo raises the human rate by 1.46 times to add minor crashes never reported to police,
+in line with the 32% under-reporting it cites. It's a reasonable estimate, but an estimate, so the wording above holds without it.</li>
+<li><b>Street matching</b> weights the human rate toward where Waymo drives. In San Francisco, human drivers on Waymo's busiest streets have
+3.56 injury crashes per million miles, against 2.77 across the county (1.29 times).
+Waymo's miles are concentrated where human drivers crash more often, so weighting toward them looks fair.</li>
+</ul>
+
+<h2>4. Source</h2>
+<p>Waymo Safety Impact Data Hub (waymo.com/safety/impact), data through June 2026. Analysis code and tests:
+github.com/misbahiqbal68/waymo-safety-claim-check</p>
+</body></html>

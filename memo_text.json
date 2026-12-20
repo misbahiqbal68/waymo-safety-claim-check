@@ -1,0 +1,7 @@
+{
+  "_note": "The mission asks you to write the recommended wording yourself. Replace recommended_wording, then run: python make_memo.py",
+  "to": "City council member",
+  "from": "Transportation department analyst",
+  "claim_checked": "82% fewer injury crashes than human drivers",
+  "recommended_wording": "DRAFT, REPLACE WITH YOUR OWN: Across 271 million driverless miles, Waymo's cars had at least two-thirds fewer injury crashes per mile than human drivers in the same cities, under every method Waymo publishes."
+}
